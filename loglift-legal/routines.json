@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "programs": [
+    {
+      "id": "beginner_full_body",
+      "name": "Beginner Full Body A/B",
+      "level": "Beginner",
+      "daysPerWeek": "3 days / week",
+      "sessionsPerWeek": 3,
+      "goal": "Learn the big lifts",
+      "description": "Alternate A and B with a rest day between sessions. Last set of each lift is AMRAP; add weight every session.",
+      "source": "r/Fitness Basic Beginner Routine",
+      "days": [
+        { "id": "a", "name": "Full Body A", "exercises": [
+          { "id": "barbell_row", "plannedSets": 3, "repRange": "5+", "rirTarget": "Last set AMRAP" },
+          { "id": "bench_press", "plannedSets": 3, "repRange": "5+", "rirTarget": "Last set AMRAP" },
+          { "id": "squat", "plannedSets": 3, "repRange": "5+", "rirTarget": "Last set AMRAP" }
+        ] },
+        { "id": "b", "name": "Full Body B", "exercises": [
+          { "id": "chin_up", "plannedSets": 3, "repRange": "5+", "rirTarget": "Last set AMRAP" },
+          { "id": "overhead_press", "plannedSets": 3, "repRange": "5+", "rirTarget": "Last set AMRAP" },
+          { "id": "deadlift", "plannedSets": 3, "repRange": "5+", "rirTarget": "Last set AMRAP" }
+        ] }
+      ]
+    }
+  ]
+}

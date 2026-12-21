@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aktuelmarket.indirimbul",
+      "sha256_cert_fingerprints": [
+        "65:03:C3:68:21:0A:C9:97:50:36:01:08:78:C1:5E:9A:6D:35:26:A1:AF:6F:9B:4C:12:0C:7E:36:E3:E9:BA:42"
+      ]
+    }
+  }
+]

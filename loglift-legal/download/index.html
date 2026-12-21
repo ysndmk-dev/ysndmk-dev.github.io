@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LogLift — Gym Workout Tracker</title>
+  <style>
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; font: 1.1rem system-ui, sans-serif; color: #142033; background: #eff4fa; }
+    main { text-align: center; padding: 1.5rem; }
+    h1 { margin: 0; font-size: 3rem; letter-spacing: -.06em; }
+    p { margin: .5rem 0 2rem; }
+    a { display: block; margin: .75rem auto; padding: 1rem 2rem; border-radius: 1rem; background: #101828; color: white; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>LogLift</h1>
+    <p>Gym Workout Tracker</p>
+    <a id="ios" href="https://apps.apple.com/app/id6837994433">App Store</a>
+    <a id="android" href="https://play.google.com/store/apps/details?id=com.ysndmk.loglift">Google Play</a>
+  </main>
+  <script>
+    const ua = navigator.userAgent;
+    if (/Android/i.test(ua)) {
+      location.replace(document.getElementById('android').href);
+    } else if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) {
+      location.replace(document.getElementById('ios').href);
+    }
+  </script>
+</body>
+</html>
